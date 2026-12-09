@@ -1,0 +1,4 @@
+RequestID|ParcelID|RecipientName|ServiceType|Urgency|RequestDateTime|Status|AssignedResource
+2001|1006|YUNG|Delivery|2|2026-10-19 15:04:14|Completed|Rider-An
+2002|1001|LIM FU YUNG|Collection|3|2026-10-19 15:14:04|Completed|Counter-A
+2003|1003|test|Collection|3|2026-11-03 23:52:13|Awaiting|

@@ -1,0 +1,2 @@
+RequestID|ParcelID|RecipientName|ServiceType|Urgency|RequestDateTime|Status|AssignedResource
+2003|1003|test|Collection|3|2026-11-03 23:52:13|Awaiting|

@@ -1,0 +1,27 @@
+Seq|Timestamp|ParcelID|ActionType|OldStatus|NewStatus|ResourceID|RequestID|Reversible|Reversed
+1|2026-10-19 15:03:41|-1|Init|-|SystemInitialised||0|0|0
+2|2026-10-19 15:04:07|1001|Register|-|Registered||0|0|0
+3|2026-10-19 15:04:14|1006|CreateRequest|Registered|OutForDelivery||2001|1|0
+4|2026-10-19 15:04:59|-1|AddResource|-|Rider|Rider-An|0|0|0
+5|2026-10-19 15:05:22|1006|Assign|Awaiting|InProgress|Rider-An|2001|1|0
+6|2026-10-19 15:05:38|1006|Complete|?|Delivered|Rider-An|2001|0|0
+7|2026-10-19 15:07:26|-1|ReleaseResource|Occupied|Available|Rider-An|0|0|0
+8|2026-10-19 15:14:04|1001|CreateRequest|Registered|ReadyForCollection||2002|1|0
+9|2026-10-19 15:14:53|-1|Init|-|SystemInitialised||0|0|0
+10|2026-10-19 15:14:56|1001|Assign|Awaiting|InProgress|Counter-A|2002|1|0
+11|2026-10-19 15:15:06|1001|Complete|ReadyForCollection|Collected|Counter-A|2002|0|0
+12|2026-10-19 15:15:36|-1|ReleaseResource|Occupied|Available|Counter-A|0|0|0
+13|2026-11-03 23:46:06|-1|Init|-|SystemInitialised||0|0|0
+14|2026-11-03 23:46:55|1002|Register|-|Registered||0|0|0
+15|2026-11-03 23:47:13|-1|Init|-|SystemInitialised||0|0|0
+16|2026-11-03 23:47:37|1003|Register|-|Registered||0|0|0
+17|2026-11-03 23:49:35|1002|Sort-Hold|Registered|OnHold||0|1|0
+18|2026-11-03 23:50:03|1002|UpdateStatus|OnHold|lll||0|0|0
+19|2026-11-03 23:50:27|1002|UpdateStatus|lll|Registered||0|0|0
+20|2026-11-03 23:51:21|1004|Register|-|Registered||0|0|0
+21|2026-11-03 23:52:13|1003|CreateRequest|Registered|ReadyForCollection||2003|1|0
+22|2026-11-03 23:56:18|-1|Init|-|SystemInitialised||0|0|0
+23|2026-11-03 23:58:10|-1|AddResource|-|Rider|Rider-B|0|0|0
+24|2026-11-03 23:58:23|-1|AddResource|-|Rider|Rider-C|0|0|0
+25|2026-11-03 23:59:19|-1|AddResource|-|Counter|Counter-B|0|0|0
+26|2026-11-03 23:59:57|1005|Register|-|Registered||0|0|0

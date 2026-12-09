@@ -1,0 +1,6 @@
+ParcelID|RecipientName|RecipientContact|DeliveryCompany|ParcelType|ArrivalDateTime|Priority(1=High,5=Low)|Status
+1001|LIM FU YUNG|0123456789|J&T|Large|2026-10-19 15:04:07|3|Collected
+1002|LIM JUN WEI|011 1058 7833|J & T Express|Document|2026-11-03 23:46:55|5|Registered
+1003|test|093|123456|Medium|2026-11-03 23:47:37|3|ReadyForCollection
+1004|test1|01110345855|J & T Express|Medium|2026-11-03 23:51:21|4|Registered
+1005|test2|02909384729|J & T Express|Document|2026-11-03 23:59:57|2|Registered

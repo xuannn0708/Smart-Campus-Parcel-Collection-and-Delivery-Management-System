@@ -1,0 +1,7 @@
+ResourceID|Type|Status|AssignedParcelID|AssignedRequestID
+Counter-A|Counter|Available|0|0
+Counter-C|Counter|Unavailable|0|0
+Rider-An|Rider|Available|0|0
+Rider-B|Rider|Available|0|0
+Rider-C|Rider|Available|0|0
+Counter-B|Counter|Available|0|0

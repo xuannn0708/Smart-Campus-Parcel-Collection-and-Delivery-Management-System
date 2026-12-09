@@ -1,0 +1,3 @@
+ParcelID|RecipientName|RecipientContact|DeliveryCompany|ParcelType|ArrivalDateTime|Priority(1=High,5=Low)|Status
+1004|test1|01110345855|J & T Express|Medium|2026-11-03 23:51:21|4|Registered
+1005|Pen|ASDF|ASDF|Document|2026-11-03 23:59:57|2|Registered
